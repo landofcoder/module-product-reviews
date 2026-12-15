@@ -79,8 +79,8 @@ class Content extends \Magento\Backend\Block\Widget
         \Magento\Framework\Registry $coreRegister,
         \Magento\Framework\ObjectManagerInterface $objectManager,
         array $data = [],
-        ImageUploadConfigDataProvider $imageUploadConfigDataProvider = null,
-        Database $fileStorageDatabase = null
+        ?ImageUploadConfigDataProvider $imageUploadConfigDataProvider = null,
+        ?Database $fileStorageDatabase = null
     ) {
         $this->_jsonEncoder = $jsonEncoder;
         $this->_mediaConfig = $mediaConfig;

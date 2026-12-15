@@ -113,7 +113,7 @@ class GalleryRepository implements GalleryRepositoryInterface
         DataObjectProcessor $dataObjectProcessor,
         StoreManagerInterface $storeManager,
         HelperData $helperData,
-        CollectionProcessorInterface $collectionProcessor = null
+        ?CollectionProcessorInterface $collectionProcessor = null
     ) {
         $this->resource = $resource;
         $this->galleryFactory = $galleryFactory;

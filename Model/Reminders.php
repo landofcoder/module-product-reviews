@@ -83,8 +83,8 @@ class Reminders extends \Magento\Framework\Model\AbstractModel implements Remind
         \Lof\ProductReviews\Helper\Data $dataHelper,
         \Magento\Framework\Stdlib\CookieManagerInterface $cookieManager,
         \Magento\Framework\Translate\Inline\StateInterface $inlineTranslation,
-        ResourceModel\Reminders $resource = null,
-        ResourceModel\Reminders\Collection $resourceCollection = null,
+        ?ResourceModel\Reminders $resource,
+        ?ResourceModel\Reminders\Collection $resourceCollection,
         \Magento\Framework\DataObjectFactory $dataObjectFactory,
         array $data = []
     ) {

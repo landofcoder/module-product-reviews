@@ -45,7 +45,7 @@ interface GetListInterface
      *
      * @return ReviewSearchResultInterface
      */
-    public function execute(SearchCriteriaInterface $searchCriteria = null, bool $moreInfo = true): ReviewSearchResultInterface;
+    public function execute(?SearchCriteriaInterface $searchCriteria = null, bool $moreInfo = true): ReviewSearchResultInterface;
 
     /**
      * Find Sources by given SearchCriteria. SearchCriteria is not required because load all sources is useful case for logged in customer
@@ -56,5 +56,5 @@ interface GetListInterface
      *
      * @return ReviewSearchResultInterface
      */
-    public function executeByCustomer(int $customerId, SearchCriteriaInterface $searchCriteria = null, bool $moreInfo = true): ReviewSearchResultInterface;
+    public function executeByCustomer(int $customerId, ?SearchCriteriaInterface $searchCriteria = null, bool $moreInfo = true): ReviewSearchResultInterface;
 }

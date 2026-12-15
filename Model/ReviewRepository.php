@@ -235,7 +235,7 @@ class ReviewRepository implements ReviewRepositoryInterface
      * @return ReviewSearchResultInterface
      * @throws \Magento\Framework\Exception\NoSuchEntityException
      */
-    public function getListReply(int $reviewId, SearchCriteriaInterface $searchCriteria = null): ReplySearchResultInterface
+    public function getListReply(int $reviewId, ?SearchCriteriaInterface $searchCriteria = null): ReplySearchResultInterface
     {
         return $this->commandGetListReply->execute($reviewId, $searchCriteria);
     }
@@ -247,7 +247,7 @@ class ReviewRepository implements ReviewRepositoryInterface
      *
      * @return ReviewSearchResultInterface
      */
-    public function getList(SearchCriteriaInterface $searchCriteria = null): ReviewSearchResultInterface
+    public function getList(?SearchCriteriaInterface $searchCriteria = null): ReviewSearchResultInterface
     {
         return $this->commandGetList->execute($searchCriteria);
     }
@@ -260,7 +260,7 @@ class ReviewRepository implements ReviewRepositoryInterface
      *
      * @return ReviewSearchResultInterface
      */
-    public function getMyList(int $customerId, SearchCriteriaInterface $searchCriteria = null): ReviewSearchResultInterface
+    public function getMyList(int $customerId, ?SearchCriteriaInterface $searchCriteria = null): ReviewSearchResultInterface
     {
         return $this->commandGetList->executeByCustomer($customerId, $searchCriteria);
     }
@@ -302,7 +302,7 @@ class ReviewRepository implements ReviewRepositoryInterface
      * @return ReviewSearchResultInterface
      * @throws \Magento\Framework\Exception\NoSuchEntityException
      */
-    public function getMyListReply(int $customerId, int $reviewId, SearchCriteriaInterface $searchCriteria = null): ReplySearchResultInterface
+    public function getMyListReply(int $customerId, int $reviewId, ?SearchCriteriaInterface $searchCriteria = null): ReplySearchResultInterface
     {
         return $this->commandGetListReply->executeByCustomer($customerId, $reviewId, $searchCriteria);
     }
