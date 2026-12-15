@@ -107,7 +107,7 @@ interface ReviewRepositoryInterface
      * @return \Lof\ProductReviews\Api\Data\ReplySearchResultInterface
      * @throws \Magento\Framework\Exception\NoSuchEntityException
      */
-    public function getListReply(int $reviewId, SearchCriteriaInterface $searchCriteria = null): \Lof\ProductReviews\Api\Data\ReplySearchResultInterface;
+    public function getListReply(int $reviewId, ?SearchCriteriaInterface $searchCriteria = null): \Lof\ProductReviews\Api\Data\ReplySearchResultInterface;
 
     /**
      * Lists the review items that match specified search criteria.
@@ -116,7 +116,7 @@ interface ReviewRepositoryInterface
      * @return \Lof\ProductReviews\Api\Data\ReviewSearchResultInterface
      */
     public function getList(
-        SearchCriteriaInterface $searchCriteria = null
+        ?SearchCriteriaInterface $searchCriteria = null
     ): \Lof\ProductReviews\Api\Data\ReviewSearchResultInterface;
 
     /**
@@ -128,7 +128,7 @@ interface ReviewRepositoryInterface
      */
     public function getMyList(
         int $customerId,
-        SearchCriteriaInterface $searchCriteria = null
+        ?SearchCriteriaInterface $searchCriteria = null
     ): \Lof\ProductReviews\Api\Data\ReviewSearchResultInterface;
 
     /**
@@ -162,7 +162,7 @@ interface ReviewRepositoryInterface
      * @return \Lof\ProductReviews\Api\Data\ReplySearchResultInterface
      * @throws \Magento\Framework\Exception\NoSuchEntityException
      */
-    public function getMyListReply(int $customerId, int $reviewId, SearchCriteriaInterface $searchCriteria = null): \Lof\ProductReviews\Api\Data\ReplySearchResultInterface;
+    public function getMyListReply(int $customerId, int $reviewId, ?SearchCriteriaInterface $searchCriteria = null): \Lof\ProductReviews\Api\Data\ReplySearchResultInterface;
 
     /**
      * Delete Review by Id

@@ -174,7 +174,7 @@ class GetList implements GetListInterface
      *
      * @return ReviewSearchResultInterface
      */
-    public function execute(SearchCriteriaInterface $searchCriteria = null,  bool $moreInfo = true): ReviewSearchResultInterface
+    public function execute(?SearchCriteriaInterface $searchCriteria = null,  bool $moreInfo = true): ReviewSearchResultInterface
     {
         /** @var Collection $collection */
         $collection = $this->reviewCollectionFactory->create();
@@ -224,7 +224,7 @@ class GetList implements GetListInterface
      *
      * @return ReviewSearchResultInterface
      */
-    public function executeByCustomer(int $customerId, SearchCriteriaInterface $searchCriteria = null,  bool $moreInfo = true): ReviewSearchResultInterface
+    public function executeByCustomer(int $customerId, ?SearchCriteriaInterface $searchCriteria = null,  bool $moreInfo = true): ReviewSearchResultInterface
     {
         /** @var Collection $collection */
         $collection = $this->reviewCollectionFactory->create();

@@ -87,7 +87,7 @@ class GetListReply implements GetListReplyInterface
      *
      * @return ReplySearchResultInterface
      */
-    public function execute(int $reviewId, SearchCriteriaInterface $searchCriteria = null): ReplySearchResultInterface
+    public function execute(int $reviewId, ?SearchCriteriaInterface $searchCriteria = null): ReplySearchResultInterface
     {
         /** @var Collection $collection */
         $collection = $this->reviewReplyCollectionFactory->create();
@@ -120,7 +120,7 @@ class GetListReply implements GetListReplyInterface
      *
      * @return ReplySearchResultInterface
      */
-    public function executeByCustomer(int $customerId, int $reviewId, SearchCriteriaInterface $searchCriteria = null): ReplySearchResultInterface
+    public function executeByCustomer(int $customerId, int $reviewId, ?SearchCriteriaInterface $searchCriteria = null): ReplySearchResultInterface
     {
         /** @var Collection $collection */
         $collection = $this->reviewReplyCollectionFactory->create();
